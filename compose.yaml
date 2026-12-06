@@ -4,7 +4,7 @@ services:
         restart: unless-stopped
         environment:
             SERVER_NAME: ${SERVER_NAME:-localhost}, php:80
-            DATABASE_URL: postgresql://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-!ChangeMe!}@database:5432/${POSTGRES_DB:-app}
+            #DATABASE_URL: postgresql://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-!ChangeMe!}@database:5432/${POSTGRES_DB:-app}
             FRANKENPHP_WORKER_CONFIG: watch
             #CADDY_SERVER_EXTRA_DIRECTIVES: "tls /etc/caddy/certs/tls.pem /etc/caddy/certs/tls.key"
             # See https://xdebug.org/docs/all_settings#mode
@@ -39,9 +39,9 @@ services:
               protocol: udp
 
     database:
-        image: postgres:18.1-alpine
+        image: postgres:18-alpine
         environment:
-            POSTGRES_DB: app
+            POSTGRES_DB: main
             POSTGRES_PASSWORD: app
             POSTGRES_USER: app
         volumes:

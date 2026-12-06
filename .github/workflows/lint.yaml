@@ -21,7 +21,7 @@ jobs:
               with:
                   coverage: "none"
                   extensions: intl, ctype, iconv
-                  php-version: 8.4
+                  php-version: 8.5
                   tools: composer, symfony
 
             - name: "Composer install"
@@ -44,7 +44,7 @@ jobs:
               with:
                   coverage: "none"
                   extensions: intl, ctype, iconv
-                  php-version: 8.4
+                  php-version: 8.5
                   tools: composer, symfony
 
             - name: "Composer install"
@@ -67,7 +67,7 @@ jobs:
               with:
                   coverage: "none"
                   extensions: intl, ctype, iconv, gd
-                  php-version: 8.4
+                  php-version: 8.5
                   tools: composer
 
             - name: "Composer install"
