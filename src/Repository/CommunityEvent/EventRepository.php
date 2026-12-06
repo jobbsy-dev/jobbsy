@@ -5,9 +5,7 @@ namespace App\Repository\CommunityEvent;
 use App\CommunityEvent\EventRepositoryInterface;
 use App\Entity\CommunityEvent\Event;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
-use Doctrine\Common\Collections\Criteria;
 use Doctrine\Persistence\ManagerRegistry;
-use SortDirection;
 use Symfony\Component\Clock\ClockInterface;
 
 /**
@@ -43,7 +41,7 @@ final class EventRepository extends ServiceEntityRepository implements EventRepo
         return $this->createQueryBuilder('event')
             ->where('event.startDate >= :today')
             ->setParameter('today', $this->clock->now())
-            ->orderBy('event.startDate', SortDirection::Ascending)
+            ->orderBy('event.startDate', \SortDirection::Ascending)
             ->setMaxResults($limit)
             ->getQuery()
             ->getResult();
@@ -57,7 +55,7 @@ final class EventRepository extends ServiceEntityRepository implements EventRepo
         return $this->createQueryBuilder('event')
             ->where('event.startDate < :today')
             ->setParameter('today', $this->clock->now())
-            ->orderBy('event.startDate', SortDirection::Descending)
+            ->orderBy('event.startDate', \SortDirection::Descending)
             ->getQuery()
             ->getResult();
     }
