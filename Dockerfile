@@ -1,6 +1,6 @@
 #syntax=docker/dockerfile:1
 
-FROM dunglas/frankenphp:1.13.3-php8.4 AS frankenphp_upstream
+FROM dunglas/frankenphp:1.14-php8.5 AS frankenphp_upstream
 
 # The different stages of this Dockerfile are meant to be built into separate images
 # https://docs.docker.com/develop/develop-images/multistage-build/#stop-at-a-specific-build-stage
@@ -25,7 +25,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN set -eux; \
 	install-php-extensions \
 		@composer \
-		apcu \
 		intl \
 		opcache \
 		zip \

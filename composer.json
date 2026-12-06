@@ -4,7 +4,7 @@
     "license": "proprietary",
     "type": "project",
     "require": {
-        "php": "^8.4",
+        "php": "^8.5",
         "ext-ctype": "*",
         "ext-dom": "*",
         "ext-exif": "*",
@@ -53,6 +53,7 @@
         "symfony/mime": "^8.0",
         "symfony/monolog-bundle": "^4.0",
         "symfony/notifier": "^8.0",
+        "symfony/polyfill-php86": "^1.44",
         "symfony/process": "^8.0",
         "symfony/property-access": "^8.0",
         "symfony/property-info": "^8.0",

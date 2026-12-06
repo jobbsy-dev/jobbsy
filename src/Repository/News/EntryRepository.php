@@ -5,7 +5,6 @@ namespace App\Repository\News;
 use App\Entity\News\Entry;
 use App\News\EntryRepositoryInterface;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
-use Doctrine\Common\Collections\Criteria;
 use Doctrine\ORM\QueryBuilder;
 use Doctrine\Persistence\ManagerRegistry;
 

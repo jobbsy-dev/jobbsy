@@ -5,7 +5,6 @@ namespace App\Repository\CommunityEvent;
 use App\CommunityEvent\EventRepositoryInterface;
 use App\Entity\CommunityEvent\Event;
 use Doctrine\Bundle\DoctrineBundle\Repository\ServiceEntityRepository;
-use Doctrine\Common\Collections\Criteria;
 use Doctrine\Persistence\ManagerRegistry;
 use Symfony\Component\Clock\ClockInterface;
 
